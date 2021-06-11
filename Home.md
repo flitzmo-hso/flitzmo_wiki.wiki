@@ -1,1 +1,1 @@
-Welcome to the flitzmo_wiki wiki!
+Herzlichen Willkommen zum Wiki des Innovationsprojekts "Leitsteuerung" der HS-Offenburg
